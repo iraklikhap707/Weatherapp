@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+         <div class="Card">
+             <div class="Card-left">
+                    
+                    <div class="zone-up">
+                        <ul>
+                               <div  class="dateTime"       id="date-time"></div>
+                               
+                            <li><img src="images/Location.png"> <span class="name"> </span>    <span class="country"></span> </li>
+                            
+                        </ul>                          
+                    </div>
+                    <div class="zone-down">
+                         <ul>
+                             <li><img src="images/Sun.png"></li>
+                             <li><span class="temp1"></span></li>
+                             <li><span class="testuse">Sunny</span></li>   
+
+                         </ul>   
+
+                    </div>
+                   
+             </div>  
+
+
+             <div class="Card-right">
+                
+                  <div class="weatherstat">
+                        <ul>
+                            
+                            <li>temp :<span class="temp"></span></li>
+                            <li>HUMIDITY:<span class="humidity"></span></li>
+                            <li>WIND:<span class="wind"></span></li>
+                            
+
+
+                        </ul>
+                     
+                  </div>  
+                  <div class="schedule">
+                       <div class="box">
+                        <div class="boxstyle">
+                        <img src="images/Sun.png">
+                        <h3 class="text"> Tue</h3>
+                        <p class="temperature">30 °C</p>
+                        </div>
+                       </div>
+
+                       <div class="box">
+                        <img src="images/Sun.png">
+                        <h3 class="text"> Wed</h3>
+                        <p class="temperature">22 °C</p>
+                       </div>
+                       
+                       <div class="box">
+                        <img src="images/Sun.png">
+                        <h3 class="text"> Thu</h3>
+                        <p class="temperature">06 °C</p>
+                       </div>
+
+                       <div class="box">
+                        <img src="images/Sun.png">
+                        <h3 class="text"> Fry</h3>
+                        <p class="temperature">26 °C</p>
+                       </div>
+
+                  </div>
+                  <div class="locationbtn">
+                    <button class="locate" id="Changelocation" ><img src="images/Location.png"> <a>Change Location</a></button>
+
+                        <div class="modal" id="modal">
+                                <div class="modal-inner">
+                                        <h2 class="modalText">Choose cities</h2>
+                                        
+                                        <label for="cities">Choose city:</label>
+                                                <select class="cities" name="cities" id="cities1">
+                                                <option value="Tbilisi">Tbilisi</option>
+                                                <option value="Gori">Gori</option>
+                                                <option value="Kobuleti">Kobuleti</option>
+                                                <option value="Batumi">Batumi</option>
+                                                <option value="Zugdidi">Zugdidi</option>
+                                                <option value="Ozurgeti">Ozurgeti</option>
+                                                <option value="Kutaisi">Kutaisi</option>
+                                                <option value="Poti">Poti</option>
+                                                    </select>
+                                                     <br><br>
+                                           
+                                    <button id="closeModal">Close</button>     
+
+                                </div>
+                        </div>        
+                  </div>
+
+
+             </div>
+
+
+         </div>
+        </div>
+    <script src="script.js"></script>
+</body>
+</html>
